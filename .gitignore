@@ -1,0 +1,16 @@
+# Ignore sensitive API keys
+.env
+
+# Ignore the local ChromaDB vector store
+chroma_db/
+
+# Ignore Chainlit specific folders
+.chainlit/
+.files/
+
+# Ignore the Python virtual environment folder
+venv/
+
+# Ignore Python cache and bytecode files
+__pycache__/
+*.pyc

@@ -1,0 +1,10 @@
+chainlit
+langchain
+google-generativeai
+python-dotenv
+langchain-community
+langchain-huggingface
+sentence-transformers
+chromadb
+pdfplumber
+tavily-python
